@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Associacao/Associacao.csproj" />
+  <Project Path="Classes/Classes.csproj" />
+  <Project Path="Composicao/Composicao.csproj" />
+  <Project Path="Heranca/Heranca.csproj" />
+</Solution>

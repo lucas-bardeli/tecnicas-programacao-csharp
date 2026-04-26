@@ -1,0 +1,48 @@
+﻿
+Console.WriteLine("Café da manhã síncrono.");
+CafeDaManha();
+Console.WriteLine("Fim do café da manhã.");
+
+static void CafeDaManha()
+{
+    Console.WriteLine("Preparar o café.");
+    var cafe = PrepararCafe();
+    Console.WriteLine("\nPreparar o pão.");
+    var pao = PrepararPao();
+    ServirCafe(cafe, pao);
+}
+
+static void ServirCafe(Cafe cafe, Pao pao)
+{
+    Console.WriteLine("\nServindo café da manhã.");
+    Thread.Sleep(2000);
+    Console.WriteLine("\nCafé da manhã servido.");
+}
+
+static Pao PrepararPao()
+{
+    Console.WriteLine("\nPartir o pão.");
+    Thread.Sleep(2000);
+    Console.WriteLine("\nPassar manteiga.");
+    Thread.Sleep(2000);
+    return new Pao();
+}
+
+static Cafe PrepararCafe()
+{
+    Console.WriteLine("\nFerver água.");
+    Thread.Sleep(2000);
+    Console.WriteLine("\nCoar o café.");
+    Thread.Sleep(2000);
+    return new Cafe();
+}
+
+internal class Cafe
+{
+
+}
+
+internal class Pao
+{
+
+}

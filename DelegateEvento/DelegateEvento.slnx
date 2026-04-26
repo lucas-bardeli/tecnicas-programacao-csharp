@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Delegate/Delegate.csproj" />
+  <Project Path="EventHandleComArgumentos/EventHandleComArgumentos.csproj" />
+  <Project Path="EventHandleSemArgumentos/EventHandleSemArgumentos.csproj" />
+  <Project Path="Evento/Evento.csproj" />
+</Solution>

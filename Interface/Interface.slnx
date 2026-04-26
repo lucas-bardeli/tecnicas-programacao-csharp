@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ICollection/ICollection.csproj" />
+  <Project Path="IEnumerable/IEnumerable.csproj" />
+  <Project Path="Interface/Interface.csproj" />
+</Solution>
