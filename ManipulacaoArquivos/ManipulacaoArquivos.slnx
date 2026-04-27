@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ArquivoTxt/ArquivoTxt.csproj" />
+  <Project Path="SerializacaoDesserializacao/SerializacaoDesserializacao.csproj" />
+  <Project Path="SerializacaoDesserializacaoJson/SerializacaoDesserializacaoJson.csproj" />
+</Solution>
